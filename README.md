@@ -34,9 +34,9 @@ A C# console application for capturing gym member details, evaluating rewards el
 
 ### [Web-Based Text Editor](https://github.com/reneilwemakete/TextEditor)
 
-A browser-based text editor with text formatting and a text download feature. This is an earlier frontend project currently awaiting improvements.
+A browser-based editor with selection-based formatting, plain-text import, HTML export, browser autosave and live word counts. Updated with a responsive interface and automated JavaScript utility tests.
 
-**Technologies:** HTML, CSS, JavaScript
+**Technologies:** HTML, CSS, vanilla JavaScript, GitHub Actions
 
 ## Professional experience
 
