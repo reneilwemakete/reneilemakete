@@ -4,21 +4,29 @@
 
 I am an early-career software developer with a background in computer science and statistics, currently studying toward a Bachelor of Computing at Belgium Campus iTversity.
 
-I enjoy solving practical problems through backend development, object-oriented programming and well-structured applications. My professional experience in product development and software quality assurance has strengthened how I approach requirements, testing and collaboration with developers.
+My focus is **backend development with C#, ASP.NET Core, SQL Server and REST APIs**. I build practical applications with attention to data modelling, access control, automated testing and dependable business logic.
 
-My long-term interests include building dependable software for healthcare and other services that make a meaningful difference.
+My professional experience working with software development teams on product requirements and quality assurance has strengthened how I approach testing, debugging and delivery. I am especially interested in using software to improve healthcare operations and patient services.
 
 ## Technical skills
 
-**Backend:** C#, .NET, ASP.NET Core, REST APIs
+**Backend:** C#, .NET 10, ASP.NET Core Web API, REST APIs, Entity Framework Core, ASP.NET Core Identity
 
-**Databases:** SQL Server, SQL, MySQL
+**Databases:** SQL Server, SQL, MySQL, EF Core migrations
 
 **Other languages:** Java, Python, JavaScript, HTML, CSS
 
-**Tools and workflow:** Git, GitHub, Visual Studio, Postman, manual QA, bug reporting, requirements documentation
+**Tools and workflow:** Git, GitHub Actions, Visual Studio, Postman, xUnit, integration testing, manual QA, bug reporting, requirements documentation
 
 ## Featured projects
+
+### [CareFlow | Healthcare Appointment Management API](https://github.com/reneilwemakete/CareFlow)
+
+A backend-first healthcare operations portfolio project built with **ASP.NET Core 10 and SQL Server**. Supports clinic-scoped patient and practitioner management, staff authentication, appointment scheduling and rescheduling, check-in, and administrator reporting. Uses EF Core migrations, SQL Server transactions to prevent overlapping bookings, and automated integration tests in GitHub Actions.
+
+**Technologies:** C#, .NET 10, ASP.NET Core, EF Core, SQL Server, ASP.NET Core Identity, xUnit, GitHub Actions
+
+*Portfolio prototype using fictional data only, not a production healthcare system.*
 
 ### [Hospital Patient and File Tracking System](https://github.com/reneilwemakete/Hospital-Patient-and-File-Tracking-System-)
 
@@ -47,7 +55,7 @@ Work alongside a software development team on quality assurance, feature testing
 ## Currently
 
 - Studying toward a Bachelor of Computing at Belgium Campus iTversity
-- Building stronger C#/.NET and SQL development skills
+- Building and demonstrating tested backend APIs with C#, ASP.NET Core and SQL Server
 - Open to junior software developer, graduate software engineer and backend development opportunities in Gauteng or remote
 
 ## Contact
